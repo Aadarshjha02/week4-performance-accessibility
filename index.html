@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Beginner friendly weekend treks in small groups.">
+  <title>Hill Trails: weekend treks</title>
+  <link rel="stylesheet" href="style.min.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#content">Skip to main content</a>
+  <header class="top wrap">
+    <a class="logo" href="#">Hill Trails</a>
+    <button id="menuBtn" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+    <button id="themeBtn" type="button">Dark mode</button>
+    <nav id="menu" aria-label="Main">
+      <a href="#trips">Trips</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+  <main id="content" class="wrap" tabindex="-1">
+    <section class="hero">
+      <img src="hills.svg" width="1200" height="500" fetchpriority="high" alt="Green hills under a blue sky with the sun">
+      <h1>Weekend walks in the hills</h1>
+      <p>Small group treks for beginners.</p>
+    </section>
+    <section id="trips">
+      <h2>Upcoming trips</h2>
+      <div class="filters" role="group" aria-label="Filter trips by difficulty">
+        <button type="button" data-level="all" aria-pressed="true">All</button>
+        <button type="button" data-level="easy" aria-pressed="false">Easy</button>
+        <button type="button" data-level="medium" aria-pressed="false">Medium</button>
+      </div>
+      <div class="grid">
+        <article data-level="easy"><h3>Forest walk</h3><p>Easy, 4 km. Shaded paths and birds.</p></article>
+        <article data-level="medium"><h3>Fort climb</h3><p>Medium, 7 km. Old walls and wide views.</p></article>
+        <article data-level="easy"><h3>Waterfall trail</h3><p>Easy, 5 km. Best after the rains.</p></article>
+        <article data-level="medium"><h3>Sunrise ridge</h3><p>Medium, 6 km. Start early, see the dawn.</p></article>
+      </div>
+    </section>
+    <section id="about" class="about">
+      <h2>About us</h2>
+      <p>We plan safe, friendly walks with a guide, clear timings and a simple packing list.</p>
+    </section>
+    <section>
+      <h2>Ask about a trip</h2>
+      <form id="form" novalidate>
+        <label for="name">Name</label><input id="name" autocomplete="name" required aria-describedby="status">
+        <label for="email">Email</label><input id="email" type="email" autocomplete="email" required aria-describedby="status">
+        <label for="message">Message</label><textarea id="message" required aria-describedby="count status" maxlength="200" rows="4"></textarea>
+        <small id="count">0 / 200</small>
+        <button type="submit">Check and send</button>
+        <p id="status" role="status"></p>
+      </form>
+    </section>
+  </main>
+  <footer id="contact"><p>Contact: <a href="mailto:hello@example.com">hello@example.com</a></p></footer>
+  </body>
+</html>
